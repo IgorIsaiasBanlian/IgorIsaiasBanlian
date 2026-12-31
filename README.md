@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Igor Isaias Banlian — SysAdmin e técnico em eletrônica, São Paulo, Brasil" width="100%">
+  <img src="assets/banner.svg" alt="Igor Isaias Banlian, SysAdmin e técnico em eletrônica, São Paulo, Brasil" width="100%">
 </p>
 
 <p align="center">
@@ -9,9 +9,9 @@
 
 ## `> whoami`
 
-Olá, eu sou o **Igor Isaias Banlian**, de **São Paulo/SP, Brasil**. Sou **SysAdmin** e **técnico em eletrônica** — *integrator/configurator of microcomputers and electronics technician*, como diz a bio.
+Olá, eu sou o **Igor Isaias Banlian**, de **São Paulo/SP, Brasil**. Sou **SysAdmin** e **técnico em eletrônica**: *integrator/configurator of microcomputers and electronics technician*, como diz a bio.
 
-Trabalho com **mobilidade elétrica na Eforce**, onde também apresento vídeos técnicos de assistência. Fora do expediente, minha bancada vira laboratório: **ESP32, displays redondos, baterias de lítio, automação sem nuvem, retro computing e handhelds** — e o que mais aparecer para desmontar, medir, soldar e fazer funcionar de novo.
+Trabalho com **mobilidade elétrica na Eforce**, onde também apresento vídeos técnicos de assistência. Fora do expediente, minha bancada vira laboratório: **ESP32, displays redondos, baterias de lítio, automação sem nuvem, retro computing e handhelds**, e o que mais aparecer para desmontar, medir, soldar e fazer funcionar de novo.
 
 No GitHub desde **2013**, com **39 repositórios públicos** de projetos, experimentos e engenharia reversa de hardware esquecido.
 
