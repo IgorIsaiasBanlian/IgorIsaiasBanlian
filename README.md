@@ -26,7 +26,6 @@ No GitHub desde **2013**, com **39 repositórios públicos** de projetos, experi
   <img src="https://img.shields.io/badge/Eletr%C3%B4nica_de_bancada-05070d?style=flat-square&logoColor=ff2a6d" alt="Eletrônica de bancada">
   <img src="https://img.shields.io/badge/Baterias_de_l%C3%ADtio-05070d?style=flat-square&logoColor=39ff6a" alt="Baterias de lítio">
   <img src="https://img.shields.io/badge/Retro_computing-05070d?style=flat-square&logoColor=fcee0a" alt="Retro computing">
-  <img src="https://img.shields.io/badge/OpenDingux-05070d?style=flat-square&logoColor=00f0ff" alt="OpenDingux">
   <img src="https://img.shields.io/badge/Automa%C3%A7%C3%A3o_sem_nuvem-05070d?style=flat-square&logoColor=ff2a6d" alt="Automação sem nuvem">
 </p>
 
@@ -42,9 +41,6 @@ No GitHub desde **2013**, com **39 repositórios públicos** de projetos, experi
 | [**led_web_control**](https://github.com/IgorIsaiasBanlian/led_web_control) | Controle de fita WS2812B/NeoPixel com ESP32-C3 por página hospedada na própria placa. |
 | [**Tivizen-SBTVD-iBZ-100**](https://github.com/IgorIsaiasBanlian/Tivizen-SBTVD-iBZ-100) | Teardown, protocolo e rebuild do app de um dongle de TV digital brasileira. Engenharia reversa para não deixar o hardware morrer. |
 | [**eumandonacasa**](https://github.com/IgorIsaiasBanlian/eumandonacasa) | Automação residencial no Arduino, sem depender de nuvem de ninguém. |
-| [**HubPortMaster**](https://github.com/IgorIsaiasBanlian/HubPortMaster) | Projeto público do laboratório Banlian. |
-| [**RetroDebian**](https://github.com/IgorIsaiasBanlian/RetroDebian) | Projeto público do laboratório Banlian. |
-| [**V2TMUMemTester**](https://github.com/IgorIsaiasBanlian/V2TMUMemTester) | Projeto público do laboratório Banlian. |
 | [**chavepluto**](https://github.com/IgorIsaiasBanlian/chavepluto) | Projeto público do laboratório Banlian. |
 
 <img src="assets/divider.svg" alt="" width="100%">
@@ -55,8 +51,8 @@ No GitHub desde **2013**, com **39 repositórios públicos** de projetos, experi
 [OK]  Gadgets DIY com ESP32 e displays redondos GC9A01
 [OK]  Eletrônica de bancada: medição, solda e reparo
 [OK]  Baterias de lítio: proteção, carga e diagnóstico
-[OK]  Retro handhelds e OpenDingux
 [OK]  Automação local, sem nuvem
+[OK]  Retro handhelds e retro computing
 [>>]  Engenharia reversa de hardware abandonado
 ```
 
