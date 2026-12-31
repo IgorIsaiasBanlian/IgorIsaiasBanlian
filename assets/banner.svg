@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Igor Isaias Banlian, SysAdmin e técnico em eletrônica, São Paulo, Brasil">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05070d"/>
+      <stop offset="0.55" stop-color="#0a0f1e"/>
+      <stop offset="1" stop-color="#12081c"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fcee0a"/>
+      <stop offset="0.55" stop-color="#00f0ff"/>
+      <stop offset="1" stop-color="#ff2a6d"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000000" opacity="0.28"/>
+    </pattern>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#00f0ff" stroke-width="1" opacity="0.07"/>
+    </pattern>
+    <clipPath id="frame"><rect x="2" y="2" width="1196" height="356"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <!-- horizonte retro -->
+    <g stroke="#ff2a6d" stroke-width="1" opacity="0.35">
+      <path d="M0 318 H1200"/><path d="M0 332 H1200"/><path d="M0 348 H1200"/>
+    </g>
+    <g stroke="#00f0ff" stroke-width="1" opacity="0.22">
+      <path d="M120 360 L420 300"/><path d="M360 360 L540 300"/><path d="M600 360 L660 300"/>
+      <path d="M840 360 L780 300"/><path d="M1080 360 L900 300"/>
+    </g>
+    <!-- sol retro fatiado -->
+    <g opacity="0.9">
+      <circle cx="1046" cy="96" r="58" fill="none" stroke="#fcee0a" stroke-width="2"/>
+      <circle cx="1046" cy="96" r="44" fill="none" stroke="#ff2a6d" stroke-width="2" opacity="0.8"/>
+      <path d="M988 96 H1104 M994 112 H1098 M1004 128 H1088" stroke="#05070d" stroke-width="5"/>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6s" repeatCount="indefinite"/>
+    </g>
+    <!-- barra de varredura -->
+    <rect x="0" y="-30" width="1200" height="26" fill="#00f0ff" opacity="0.05">
+      <animate attributeName="y" values="-30;360" dur="7s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- HUD cantos -->
+    <g fill="none" stroke="#fcee0a" stroke-width="3">
+      <path d="M14 44 V14 H44"/><path d="M1156 14 H1186 V44"/>
+      <path d="M1186 316 V346 H1156"/><path d="M44 346 H14 V316"/>
+    </g>
+    <rect x="2" y="2" width="1196" height="356" fill="none" stroke="#00f0ff" stroke-width="1" opacity="0.5"/>
+
+    <!-- topo HUD -->
+    <text x="34" y="42" font-family="'Courier New',monospace" font-size="15" fill="#00f0ff" letter-spacing="2">BANLIAN.SYS // PROFILE_UPLINK</text>
+    <circle cx="972" cy="36" r="5" fill="#39ff6a">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+    </circle>
+    <text x="986" y="42" font-family="'Courier New',monospace" font-size="15" fill="#39ff6a" letter-spacing="2">ONLINE</text>
+    <text x="34" y="66" font-family="'Courier New',monospace" font-size="13" fill="#8a93a6">EST. 2013 · 39 PUBLIC REPOS · SAO PAULO / BR</text>
+
+    <!-- nome com glitch -->
+    <g font-family="Verdana,Geneva,sans-serif" font-weight="900" font-size="76" letter-spacing="2">
+      <text x="34" y="152" fill="#ff2a6d" opacity="0.75">IGOR BANLIAN
+        <animateTransform attributeName="transform" type="translate" values="0 0;-3 0;2 0;0 0;0 0" keyTimes="0;0.04;0.08;0.12;1" dur="3.2s" repeatCount="indefinite"/>
+      </text>
+      <text x="38" y="152" fill="#00f0ff" opacity="0.75">IGOR BANLIAN
+        <animateTransform attributeName="transform" type="translate" values="0 0;3 0;-2 0;0 0;0 0" keyTimes="0;0.05;0.09;0.13;1" dur="3.2s" repeatCount="indefinite"/>
+      </text>
+      <text x="36" y="152" fill="#f5f7fa">IGOR BANLIAN</text>
+    </g>
+    <rect x="36" y="168" width="560" height="5" fill="url(#neon)"/>
+    <text x="36" y="204" font-family="'Courier New',monospace" font-size="21" fill="#fcee0a" letter-spacing="1">SYSADMIN // ELECTRONICS TECHNICIAN</text>
+    <text x="36" y="234" font-family="'Courier New',monospace" font-size="16" fill="#c7cede">integrator/configurator of microcomputers</text>
+    <text x="36" y="258" font-family="'Courier New',monospace" font-size="16" fill="#c7cede">ESP32 · bancada · baterias de lítio · retro computing</text>
+
+    <!-- chips -->
+    <g font-family="'Courier New',monospace" font-size="13">
+      <g><rect x="36" y="278" width="118" height="26" fill="none" stroke="#00f0ff"/><text x="48" y="296" fill="#00f0ff">ESP32</text></g>
+      <g><rect x="166" y="278" width="118" height="26" fill="none" stroke="#fcee0a"/><text x="178" y="296" fill="#fcee0a">LINUX</text></g>
+      <g><rect x="296" y="278" width="150" height="26" fill="none" stroke="#ff2a6d"/><text x="308" y="296" fill="#ff2a6d">RETRO / DIY</text></g>
+      <g><rect x="458" y="278" width="150" height="26" fill="none" stroke="#39ff6a"/><text x="470" y="296" fill="#39ff6a">NO-CLOUD</text></g>
+    </g>
+
+    <!-- terminal -->
+    <g>
+      <rect x="760" y="150" width="404" height="154" fill="#03050a" opacity="0.88" stroke="#00f0ff" stroke-width="1"/>
+      <rect x="760" y="150" width="404" height="26" fill="#0d1526"/>
+      <circle cx="778" cy="163" r="5" fill="#ff2a6d"/><circle cx="796" cy="163" r="5" fill="#fcee0a"/><circle cx="814" cy="163" r="5" fill="#39ff6a"/>
+      <text x="832" y="168" font-family="'Courier New',monospace" font-size="13" fill="#8a93a6">igor@banlian: ~/lab</text>
+      <g font-family="'Courier New',monospace" font-size="15">
+        <text x="778" y="202" fill="#39ff6a">$ whoami</text>
+        <text x="778" y="226" fill="#e8ecf4">igor_banlian</text>
+        <text x="778" y="250" fill="#39ff6a">$ cat status.txt</text>
+        <text x="778" y="274" fill="#e8ecf4">building gadgets...</text>
+        <rect x="958" y="260" width="10" height="17" fill="#fcee0a">
+          <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/>
+        </rect>
+      </g>
+    </g>
+
+    <rect width="1200" height="360" fill="url(#scan)" pointer-events="none"/>
+  </g>
+</svg>
