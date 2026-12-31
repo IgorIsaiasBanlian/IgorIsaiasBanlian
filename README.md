@@ -41,7 +41,7 @@ No GitHub desde **2013**, com **39 repositórios públicos** de projetos, experi
 | [**led_web_control**](https://github.com/IgorIsaiasBanlian/led_web_control) | Controle de fita WS2812B/NeoPixel com ESP32-C3 por página hospedada na própria placa. |
 | [**Tivizen-SBTVD-iBZ-100**](https://github.com/IgorIsaiasBanlian/Tivizen-SBTVD-iBZ-100) | Teardown, protocolo e rebuild do app de um dongle de TV digital brasileira. Engenharia reversa para não deixar o hardware morrer. |
 | [**eumandonacasa**](https://github.com/IgorIsaiasBanlian/eumandonacasa) | Automação residencial no Arduino, sem depender de nuvem de ninguém. |
-| [**chavepluto**](https://github.com/IgorIsaiasBanlian/chavepluto) | Projeto público do laboratório Banlian. |
+| [**chavepluto**](https://github.com/IgorIsaiasBanlian/chavepluto) | Criptografa e descriptografa mensagens e arquivos de texto pelo método Chave Pluto, nascido de um desafio de shell script de um YouTuber que contava como ele e a mina de quem ele gostava trocavam mensagens secretas com essa criptografia simples ❤️ |
 
 <img src="assets/divider.svg" alt="" width="100%">
 
